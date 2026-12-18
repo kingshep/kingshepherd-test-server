@@ -1,0 +1,18 @@
+{
+ "server_name": "King Shepherd's Test Server",
+ "generated_at": "2026-12-18 18:59 UTC",
+ "status": {
+  "online": false,
+  "player_count": 0,
+  "players": []
+ },
+ "leaderboard": [
+  {
+   "name": "christophertothshepherd101",
+   "kills": 0,
+   "deaths": 6,
+   "kd": 0.0
+  }
+ ],
+ "highlights": []
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>King Shepherd&#x27;s Test Server — Shepherd's Kill Feed</title>
+<style>
+body { background:#10130f; color:#e8ece8; font-family: Georgia, serif;
+       margin:0; padding:24px; }
+main { max-width:760px; margin:0 auto; }
+h1 { color:#ffd166; font-size:28px; margin-bottom:4px; }
+h2 { color:#ffd166; font-size:20px; margin-top:28px; }
+table { width:100%; border-collapse:collapse; margin-top:8px; }
+th, td { text-align:left; padding:6px 8px; border-bottom:1px solid #2c352c; }
+th { color:#9fb59f; font-weight:normal; }
+.status { font-size:18px; margin-top:12px; }
+.on { color:#7dd87d; } .off { color:#d88a7d; }
+.note { color:#93a093; font-size:13px; margin-top:24px; }
+ul { padding-left:20px; } li { margin:4px 0; }
+</style></head><body><main>
+<h1>King Shepherd&#x27;s Test Server</h1>
+<p class="status" id="status">🔴 Offline — 0 player(s) on now</p>
+<p id="updated">Updated 2026-12-18 18:59 UTC by Shepherd's Kill Feed</p>
+<h2>Top killers</h2>
+<table><tr><th>#</th><th>Player</th><th>Kills</th><th>Deaths</th><th>K/D</th></tr>
+<tr><td>1</td><td>christophertothshepherd101</td><td>0</td><td>6</td><td>0.00</td></tr>
+</table>
+<p class="note">Stats are built from the server log by Shepherd's Kill Feed. Positions are never published — this page shows status, totals and highlights only.</p>
+
+<script>
+fetch('data.json', {cache: 'no-store'}).then(r => r.json()).then(d => {
+  document.getElementById('status').textContent =
+    (d.status.online ? '🟢 Online' : '🔴 Offline') +
+    ' — ' + d.status.player_count + ' player(s) on now';
+  document.getElementById('updated').textContent =
+    'Updated ' + d.generated_at + ' by Shepherd\'s Kill Feed';
+}).catch(() => {});
+</script>
+
+</main></body></html>
