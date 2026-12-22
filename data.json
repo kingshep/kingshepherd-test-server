@@ -1,6 +1,6 @@
 {
  "server_name": "King Shepherd's Test Server",
- "generated_at": "2026-12-18 18:59 UTC",
+ "generated_at": "2026-12-22 03:11 UTC",
  "status": {
   "online": false,
   "player_count": 0,
@@ -10,7 +10,7 @@
   {
    "name": "christophertothshepherd101",
    "kills": 0,
-   "deaths": 6,
+   "deaths": 23,
    "kd": 0.0
   }
  ],
